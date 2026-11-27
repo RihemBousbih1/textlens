@@ -1,0 +1,17 @@
+[
+  {
+    "name": "FR - administratif",
+    "lang": "fr",
+    "text": "Conformément aux dispositions réglementaires en vigueur, les demandeurs sont tenus de transmettre l'intégralité des pièces justificatives requises dans un délai de trente jours à compter de la notification de la décision, faute de quoi leur dossier sera considéré comme irrecevable et ne pourra faire l'objet d'aucun réexamen ultérieur par les services compétents."
+  },
+  {
+    "name": "FR - santé",
+    "lang": "fr",
+    "text": "L'hypertension artérielle, fréquemment asymptomatique, constitue un facteur de risque majeur de maladies cardiovasculaires; c'est pourquoi un dépistage régulier, associé à une alimentation pauvre en sel et à une activité physique adaptée, est vivement recommandé par les autorités sanitaires, en particulier chez les personnes âgées de plus de cinquante ans."
+  },
+  {
+    "name": "EN - science",
+    "lang": "en",
+    "text": "Anthropogenic greenhouse gas emissions, predominantly resulting from the combustion of fossil fuels, have substantially intensified the natural greenhouse effect, thereby precipitating a measurable increase in global mean surface temperatures and contributing to the accelerated melting of polar ice sheets, which in turn exacerbates sea level rise."
+  }
+]
